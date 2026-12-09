@@ -1,0 +1,6 @@
+{
+  "status": "complete",
+  "seconds": 551.3982418839987,
+  "gpu_count": 1,
+  "scope": "Whole diagnostic including load/I/O/NLL; not inference latency"
+}

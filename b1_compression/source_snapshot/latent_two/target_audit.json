@@ -1,0 +1,34 @@
+{
+  "train": {
+    "n": 2000,
+    "reference_equation_count_histogram": {
+      "0": 1,
+      "1": 344,
+      "2": 748,
+      "3": 512,
+      "4": 249,
+      "5": 96,
+      "6": 32,
+      "7": 14,
+      "8": 4
+    },
+    "changed_grouping_rows": 395,
+    "all_equation_content_preserved": true,
+    "max_two_step_last_slot_tokens": 78
+  },
+  "validation": {
+    "n": 200,
+    "reference_equation_count_histogram": {
+      "1": 41,
+      "2": 77,
+      "3": 53,
+      "4": 21,
+      "5": 6,
+      "6": 1,
+      "9": 1
+    },
+    "changed_grouping_rows": 29,
+    "all_equation_content_preserved": true,
+    "max_two_step_last_slot_tokens": 54
+  }
+}

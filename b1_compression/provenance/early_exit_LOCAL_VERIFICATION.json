@@ -1,0 +1,27 @@
+{
+  "archive_sha256": "4aa14ef0f3a311118c975b55feee91360eebcccfb79f15317f8a9ea9d0b3f314",
+  "summary_recomputed_matches": {
+    "smoke": true,
+    "validation200": true
+  },
+  "b1_archive_hashes_match": true,
+  "b1_4step_token_and_correctness_parity": 200,
+  "validation_data_match": 200,
+  "answer_correctness_rechecked": 600,
+  "two_three_common_correct": [
+    "gsm8k-aug-train-2004",
+    "gsm8k-aug-train-2005",
+    "gsm8k-aug-train-2157"
+  ],
+  "only_three_correct": [
+    "gsm8k-aug-train-2057",
+    "gsm8k-aug-train-2159",
+    "gsm8k-aug-train-2186"
+  ],
+  "only_two_correct": [
+    "gsm8k-aug-train-2144",
+    "gsm8k-aug-train-2151",
+    "gsm8k-aug-train-2155"
+  ],
+  "same_predictions_two_three": 109
+}

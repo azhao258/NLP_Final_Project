@@ -1,0 +1,99 @@
+{
+  "model": "b1",
+  "learning_rate": 0.0003,
+  "n": 200,
+  "correct": 12,
+  "parse_failures": 0,
+  "answer_capped": 0,
+  "all_slots": 1000,
+  "arithmetic_valid": 1000,
+  "explanation_capped": 0,
+  "valid_slots": 478,
+  "strict_match": 1,
+  "conservative_equivalent": 2,
+  "operand_match": 4,
+  "operator_match": 190,
+  "result_match": 6,
+  "em": 0.06,
+  "slots": [
+    {
+      "slot": 0,
+      "unique": 2,
+      "most_common": [
+        [
+          "<<3*15=45>>",
+          156
+        ],
+        [
+          "<<3*12=36>>",
+          44
+        ]
+      ],
+      "max_frequency": 156
+    },
+    {
+      "slot": 1,
+      "unique": 2,
+      "most_common": [
+        [
+          "<<3*4=12>>",
+          197
+        ],
+        [
+          "<<3*2=6>>",
+          3
+        ]
+      ],
+      "max_frequency": 197
+    },
+    {
+      "slot": 2,
+      "unique": 3,
+      "most_common": [
+        [
+          "<<2*3=6>>",
+          140
+        ],
+        [
+          "<<3*2=6>>",
+          59
+        ],
+        [
+          "<<3*4=12>>",
+          1
+        ]
+      ],
+      "max_frequency": 140
+    },
+    {
+      "slot": 3,
+      "unique": 2,
+      "most_common": [
+        [
+          "<<2*3=6>>",
+          181
+        ],
+        [
+          "<<3*2=6>>",
+          19
+        ]
+      ],
+      "max_frequency": 181
+    },
+    {
+      "slot": 4,
+      "unique": 2,
+      "most_common": [
+        [
+          "<<2*3=6>>",
+          186
+        ],
+        [
+          "<<3*2=6>>",
+          14
+        ]
+      ],
+      "max_frequency": 186
+    }
+  ]
+}

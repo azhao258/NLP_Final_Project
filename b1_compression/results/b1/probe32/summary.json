@@ -1,0 +1,20 @@
+{
+  "train": {
+    "n": 32,
+    "reference_correct": 2,
+    "latent_correct": 0,
+    "reference_capped": 0,
+    "latent_capped": 0,
+    "reference_parse_failures": 0,
+    "latent_parse_failures": 0
+  },
+  "validation": {
+    "n": 32,
+    "reference_correct": 1,
+    "latent_correct": 1,
+    "reference_capped": 0,
+    "latent_capped": 0,
+    "reference_parse_failures": 0,
+    "latent_parse_failures": 0
+  }
+}

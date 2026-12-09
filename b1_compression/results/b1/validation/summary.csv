@@ -1,0 +1,2 @@
+dataset,n,em,parse_failures,latent_steps,reference_type,reference_count,mean_reference_tokens,length_ratio,mean_answer_tokens,capped,mean_seconds,median_seconds,p95_seconds
+validation,200,0.06,0,4,equation,200,18.46,4.615,5.045,0,0.24038400013010686,0.2522682624985464,0.2643554571543063

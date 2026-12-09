@@ -1,0 +1,88 @@
+{
+  "checkpoint_sha256": "c20e9ca1b997b1d52404e453ab941a2e247d27b1cdd927a1494dad782247548e",
+  "config": {
+    "seed": 11,
+    "latent_steps": 4,
+    "epochs": 3,
+    "micro_batch_size": 1,
+    "gradient_accumulation": 8,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.01,
+    "warmup_steps": 38,
+    "max_grad_norm": 1.0,
+    "save_every": 50,
+    "lora_r": 128,
+    "lora_alpha": 32,
+    "lora_dropout": 0.1,
+    "projection_dim": 768,
+    "explain_loss_factor": 1.0,
+    "distill_loss_factor": 1.0,
+    "ref_loss_factor": 1.0,
+    "answer_max_tokens": 64,
+    "decode_max_tokens": 64
+  },
+  "runtime": {
+    "torch": "2.7.1+cu126",
+    "transformers": "4.52.4",
+    "peft": "0.15.2",
+    "gpu": "NVIDIA RTX A6000",
+    "cuda": "12.6"
+  },
+  "smoke": true,
+  "sample_ids": [
+    "gsm8k-aug-train-2000",
+    "gsm8k-aug-train-2001",
+    "gsm8k-aug-train-2002",
+    "gsm8k-aug-train-2003",
+    "gsm8k-aug-train-2004",
+    "gsm8k-aug-train-2005"
+  ],
+  "precision": "BF16 weights and autocast",
+  "greedy": true,
+  "batch_size": 1,
+  "steps": [
+    4,
+    3,
+    2
+  ],
+  "repeats": 3,
+  "warmups_per_arm": 5,
+  "order": "cycle all six permutations by question and repeat",
+  "source_lock": {
+    "files": {
+      "SIM-CoT/CODI/src/model.py": "0e20c58f4a61148b7ee19d9b4d032f87c9455398a15c6b8f1ab2e50d50873262",
+      "baseline_next/__init__.py": "5eadd96e3f6ab52f7b283ec266a6dea70e9be8546edd131151e048bc97ed47c4",
+      "baseline_next/analyze.py": "fdc075722eb44bf193381a08a0df5a31e47a35efbe3b1727ff415c3d82e18046",
+      "baseline_next/diagnose.py": "a7daf9cde675aa8e5427977d56bfae04c0e63a11bc4587efff4b61f9ccefb913",
+      "baseline_next/export_results.py": "0e691305a45948e545c05c583116707aa290f3b89180fe533e581ef4db08d113",
+      "baseline_next/frozen_b1.json": "511f8d54e6815d738f6e2cb72534253e0457d2e5737fdb6f159c9d6a0a1af298",
+      "baseline_next/package.py": "b3ad73c98e06c8015d114a24fceb180cb13ed15a905bfbec70026c7b99fb8f44",
+      "baseline_next/protocol.py": "066e8e4c1cb5942dc563eb0e4af0b40d045abbf7e104fdfe71853eea59048bba",
+      "baseline_next/run_checks.py": "ade6a632ab1a6bc5271291bcd114f087a3eb043da194395cd02917093d5a6946",
+      "baseline_next/test_diagnostic.py": "05e8cd058bb248a66391ae45041a6973f8c5354f66f0f4336982a19ef87b5943",
+      "baseline_tuning/lock.json": "92315c8a4044073cd50addeabf9c0ecd425862c6fdfaa6433f5140780f028d10",
+      "baseline_tuning/protocol.py": "519a0ac228cdcaaddd179eb821e43006eace2668e18b1489ff3b079d52457386",
+      "baseline_tuning/train.py": "70465e65bebaf1da8bab5d00910c80127145550541f2321f6156ba40a55ba800",
+      "e1/metrics.py": "d0977f46786b9049e45349b5f5999a228aca34821188c3b75f7d775cbea597c5",
+      "e2/summarize_baselines.py": "ccbd8b59ec35e972df4e7e60ea308a46f19d8c78e81ea8081c9124a84c77be64",
+      "e3/common.py": "abcc1adc9e287c9c048764648fbc2063fca16254859b96889eb191fab4c44976",
+      "e3/diagnose.py": "cc21f2b9775a8238fe3c81e15ca6a3765e72bf1aca1aff0ab4d1cb65873752c2",
+      "e3/train.py": "2c0675bca0f748afbd25fa46468ca10d874082f6b43b55824d606fe886acdaa1",
+      "e4/analyze.py": "9006da449974a851058de1ed3f74981ef2b562639b2b4f2aa269b56c606afdf6",
+      "e5/p0_diagnose.py": "3631f44aee7af7928dc9128032afde00747fb386f7c4cccd2884eb781dd8455a",
+      "latent_exit/analyze.py": "d3c279f48617accab63e06aa1416e172f62707f9d391f61956bfd07b7c37e295",
+      "latent_exit/export_results.py": "f08c3cc38633ac2f621431666e49b088ea16125cb0e66b075b589c8b1e6c4f07",
+      "latent_exit/local_checks.py": "f61d24a1cfe6fdeb1cfa12bf6ff24f544046485e969e8e1506e2b09acb8cb76e",
+      "latent_exit/package.py": "fc10d9e52126d1201e4954a7798df4593004dfaedd9958fc4d0f91868ce9e876",
+      "latent_exit/run.py": "e834be1a246aef837f5c26ff325a766027c062a8073b9ed778c2eeec726867da",
+      "latent_exit/test_cpu.py": "41bb35df9ce7a0dd2e3e7d8c358121077556081ac3363f2cdfb15763c350baa6",
+      "latent_exit/__init__.py": "16183ecea6d5dc58c5e688aea3b4c4652248f050966ab121ac22546a4a781afa",
+      "baseline_next/diagnostic_lock.json": "f10d706cf4b7446697d6f944a4306bbfe447106a290f17e2625ff9f960b92b14"
+    }
+  },
+  "archive_sha256": {
+    "config.json": "75a46e894b9230b8d9a255b412cc1d577bd8692e07009f4506ca9e03fa9d85e6",
+    "validation.predictions.jsonl": "9a07fa306531515a9fc4d1279a7125fca52edf9b4324b470101ccbfa3f7c402c"
+  },
+  "scope": "Inference only; validation only; no training or automatic training launch"
+}

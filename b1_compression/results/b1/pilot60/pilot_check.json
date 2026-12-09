@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "variant": "b1",
+  "updates": 60,
+  "scheduler_budget": 750,
+  "actual_resume": "50 -> 60",
+  "checkpoint_sha256": "5d709a40eb044e89fdc1cd3866744271bc6c27214747bfa62c470c5c6fc5b13c",
+  "gradient_max": 130.8616943359375,
+  "note": "Technical pilot only. Review loss trajectory; does not establish final stability or accuracy."
+}

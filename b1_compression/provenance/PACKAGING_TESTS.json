@@ -1,0 +1,30 @@
+{
+  "checked_at_utc": "2026-12-09T17:15:04.743331+00:00",
+  "checks": [
+    {
+      "name": "all_python_syntax",
+      "status": "PASS",
+      "files": 52
+    },
+    {
+      "name": "prepare_workspace_exact_copies",
+      "status": "PASS",
+      "files": 83
+    },
+    {
+      "name": "prepare_refuses_existing_directory",
+      "status": "PASS"
+    },
+    {
+      "name": "verifier_rejects_tampered_data",
+      "status": "PASS"
+    },
+    {
+      "name": "verifier_rejects_unlisted_file",
+      "status": "PASS"
+    }
+  ],
+  "training_started": false,
+  "inference_started": false,
+  "weights_loaded": false
+}

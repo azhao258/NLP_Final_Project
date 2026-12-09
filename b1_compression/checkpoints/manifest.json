@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "included_as_git_files": false,
+  "release_publication_status": "not_published_by_this_packaging_task",
+  "source_manifest": {
+    "path": "server_backup_weights_20261126/selected_weights_manifest.json",
+    "sha256": "409fcefd5463f6525753baed8651079c5d2bcf8f3b005c5f42bbce89f08e979d"
+  },
+  "files": [
+    {
+      "name": "shared_init",
+      "restore_relative_path": "e3_runs/shared_init.pt",
+      "local_relative_path": "server_backup_weights_20261126/e3_runs/shared_init.pt",
+      "bytes": 1075966903,
+      "sha256": "39576dd4726735472d9298d17de8dc14969ce912e860fa93ec8bcbea380b2e3e",
+      "download_url": null,
+      "verification": {
+        "checked_at_utc": "2026-12-09T17:10:05.313721+00:00",
+        "method": "Streaming SHA-256 of the current local file; compared with selected_weights_manifest.json",
+        "status": "PASS"
+      }
+    },
+    {
+      "name": "b1_four_step",
+      "restore_relative_path": "baseline_tuning_runs/b1/last.pt",
+      "local_relative_path": "server_backup_weights_20261126/baseline_tuning_runs/b1/last.pt",
+      "bytes": 2232098253,
+      "sha256": "c20e9ca1b997b1d52404e453ab941a2e247d27b1cdd927a1494dad782247548e",
+      "download_url": null,
+      "verification": {
+        "checked_at_utc": "2026-12-09T17:10:07.212318+00:00",
+        "method": "Streaming SHA-256 of the current local file; compared with selected_weights_manifest.json",
+        "status": "PASS"
+      }
+    },
+    {
+      "name": "retrained_two_step",
+      "restore_relative_path": "latent_two_runs/two/last.pt",
+      "local_relative_path": "server_backup_weights_20261126/latent_two_runs/two/last.pt",
+      "bytes": 2232101325,
+      "sha256": "45785c1912a48f906094097c2c8bfcfa54378aafae21a8831735afac9b9a91a5",
+      "download_url": null,
+      "verification": {
+        "checked_at_utc": "2026-12-09T17:10:09.110258+00:00",
+        "method": "Streaming SHA-256 of the current local file; compared with selected_weights_manifest.json",
+        "status": "PASS"
+      }
+    }
+  ],
+  "note": "B1 is reused for K=4/3/2 inference. The two-step model was trained from the original shared initialization, not from the trained B1 checkpoint."
+}

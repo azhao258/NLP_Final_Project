@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "tests_run": 6,
+  "scope": "Server protocol and tiny-model checks",
+  "model_checks": "PASS",
+  "gpu_training": "NOT STARTED by this checker",
+  "log": "test_only_steps_change_and_full_sample_order (latent_two.test_protocol.ProtocolTests.test_only_steps_change_and_full_sample_order) ... ok\ntest_paired_churn_and_time_calculation (latent_two.test_protocol.ProtocolTests.test_paired_churn_and_time_calculation) ... ok\ntest_report_roundtrip_and_tamper_rejection (latent_two.test_protocol.ProtocolTests.test_report_roundtrip_and_tamper_rejection) ... ok\ntest_resume_and_final_budget_reject_wrong_states (latent_two.test_protocol.ProtocolTests.test_resume_and_final_budget_reject_wrong_states) ... ok\ntest_syntax_and_reused_update (latent_two.test_protocol.ProtocolTests.test_syntax_and_reused_update) ... ok\ntest_two_step_forward_strict_init_gradients_and_resume (latent_two.test_model.ModelTests.test_two_step_forward_strict_init_gradients_and_resume) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 3.720s\n\nOK\n"
+}

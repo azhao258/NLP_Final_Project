@@ -1,0 +1,312 @@
+{
+  "status": "PASS",
+  "archive": {
+    "archive": "D:\\NLP_Final_Project\\latent_two_results.tar.gz",
+    "archive_sha256": "053c01aa579bd2b2a36252560a87ced8e4ac92d94d0b7604ca5946f6b870e632",
+    "independent_server_archive_sha256_available": true,
+    "archive_entries": 38,
+    "manifest_files_verified": 37,
+    "archived_source_matches_workspace": {
+      "latent_two/README.md": true,
+      "latent_two/__init__.py": true,
+      "latent_two/analyze.py": true,
+      "latent_two/audit.py": true,
+      "latent_two/evaluate.py": true,
+      "latent_two/export_results.py": true,
+      "latent_two/local_checks.json": true,
+      "latent_two/lock.json": true,
+      "latent_two/package.py": true,
+      "latent_two/protocol.py": true,
+      "latent_two/run_checks.py": true,
+      "latent_two/run_training.sh": true,
+      "latent_two/target_audit.json": true,
+      "latent_two/test_model.py": true,
+      "latent_two/test_protocol.py": true,
+      "latent_two/train.py": true,
+      "latent_two/two.json": true
+    },
+    "weights_included": false,
+    "checkpoint_sha256_reported": "45785c1912a48f906094097c2c8bfcfa54378aafae21a8831735afac9b9a91a5",
+    "server_archive_sha256": "053c01aa579bd2b2a36252560a87ced8e4ac92d94d0b7604ca5946f6b870e632",
+    "server_archive_sha256_matches": true,
+    "archive_members_rechecked": 38
+  },
+  "manifest_files_verified": 37,
+  "configuration_only_change": {
+    "latent_steps": [
+      4,
+      2
+    ]
+  },
+  "initialization_file_hash_verified": true,
+  "updates": 750,
+  "sample_presentations": 6000,
+  "source_hashes_verified": 32,
+  "maximum_loss_sum_error": 3.3155083656311035e-07,
+  "sessions": [
+    {
+      "session_id": "bb14b5be94074ce39cb017e4eaa1b0f1",
+      "start_update": 0,
+      "completed_updates": 2,
+      "seconds": 19.585867418998532,
+      "gpu_count": 1,
+      "status": "paused",
+      "loop_seconds": 14.177646799002105,
+      "note": "Includes load/save and caught failures; SIGKILL needs external accounting."
+    },
+    {
+      "session_id": "6be3e85560f4401095dcda6d1560f083",
+      "start_update": 2,
+      "completed_updates": 750,
+      "seconds": 3321.7827808449983,
+      "gpu_count": 1,
+      "status": "complete",
+      "loop_seconds": 3315.145427055002,
+      "note": "Includes load/save and caught failures; SIGKILL needs external accounting."
+    }
+  ],
+  "training_seconds": 3341.368648263997,
+  "evaluation_seconds": 408.7623500280024,
+  "train_loop_validation": [
+    {
+      "update": 250,
+      "validation": {
+        "n": 200,
+        "correct": 7,
+        "em": 0.035
+      }
+    },
+    {
+      "update": 500,
+      "validation": {
+        "n": 200,
+        "correct": 13,
+        "em": 0.065
+      }
+    },
+    {
+      "update": 750,
+      "validation": {
+        "n": 200,
+        "correct": 8,
+        "em": 0.04
+      }
+    }
+  ],
+  "summary_recomputed_matches": true,
+  "answer_records_rechecked": 600,
+  "b1_previous_output_parity_records": 400,
+  "summary": {
+    "arms": {
+      "b1_4": {
+        "n": 200,
+        "correct": 12,
+        "em": 0.06,
+        "retained_ids": [
+          "gsm8k-aug-train-2004",
+          "gsm8k-aug-train-2005",
+          "gsm8k-aug-train-2035",
+          "gsm8k-aug-train-2084",
+          "gsm8k-aug-train-2099",
+          "gsm8k-aug-train-2128",
+          "gsm8k-aug-train-2139",
+          "gsm8k-aug-train-2142",
+          "gsm8k-aug-train-2155",
+          "gsm8k-aug-train-2157",
+          "gsm8k-aug-train-2160",
+          "gsm8k-aug-train-2186"
+        ],
+        "lost_ids": [],
+        "gained_ids": [],
+        "mean_seconds": 0.24161620954950194,
+        "median_paired_speedup": 1.0,
+        "mean_answer_tokens": 5.045,
+        "parse_failures": 0,
+        "capped": 0
+      },
+      "b1_2": {
+        "n": 200,
+        "correct": 6,
+        "em": 0.03,
+        "retained_ids": [
+          "gsm8k-aug-train-2004",
+          "gsm8k-aug-train-2005",
+          "gsm8k-aug-train-2155",
+          "gsm8k-aug-train-2157"
+        ],
+        "lost_ids": [
+          "gsm8k-aug-train-2035",
+          "gsm8k-aug-train-2084",
+          "gsm8k-aug-train-2099",
+          "gsm8k-aug-train-2128",
+          "gsm8k-aug-train-2139",
+          "gsm8k-aug-train-2142",
+          "gsm8k-aug-train-2160",
+          "gsm8k-aug-train-2186"
+        ],
+        "gained_ids": [
+          "gsm8k-aug-train-2144",
+          "gsm8k-aug-train-2151"
+        ],
+        "mean_seconds": 0.19789838479973695,
+        "median_paired_speedup": 1.2197982998371488,
+        "mean_answer_tokens": 5.025,
+        "parse_failures": 0,
+        "capped": 0
+      },
+      "two_2": {
+        "n": 200,
+        "correct": 6,
+        "em": 0.03,
+        "retained_ids": [
+          "gsm8k-aug-train-2004",
+          "gsm8k-aug-train-2084",
+          "gsm8k-aug-train-2160"
+        ],
+        "lost_ids": [
+          "gsm8k-aug-train-2005",
+          "gsm8k-aug-train-2035",
+          "gsm8k-aug-train-2099",
+          "gsm8k-aug-train-2128",
+          "gsm8k-aug-train-2139",
+          "gsm8k-aug-train-2142",
+          "gsm8k-aug-train-2155",
+          "gsm8k-aug-train-2157",
+          "gsm8k-aug-train-2186"
+        ],
+        "gained_ids": [
+          "gsm8k-aug-train-2123",
+          "gsm8k-aug-train-2144",
+          "gsm8k-aug-train-2192"
+        ],
+        "mean_seconds": 0.19787128357038455,
+        "median_paired_speedup": 1.2193166187554505,
+        "mean_answer_tokens": 5.025,
+        "parse_failures": 0,
+        "capped": 0
+      }
+    },
+    "trained_vs_early_exit": {
+      "retained_ids": [
+        "gsm8k-aug-train-2004",
+        "gsm8k-aug-train-2144"
+      ],
+      "lost_ids": [
+        "gsm8k-aug-train-2005",
+        "gsm8k-aug-train-2151",
+        "gsm8k-aug-train-2155",
+        "gsm8k-aug-train-2157"
+      ],
+      "gained_ids": [
+        "gsm8k-aug-train-2084",
+        "gsm8k-aug-train-2123",
+        "gsm8k-aug-train-2160",
+        "gsm8k-aug-train-2192"
+      ]
+    },
+    "interpretation": "Descriptive reused-validation comparison only; no statistical equivalence or automatic baseline replacement."
+  },
+  "trained_vs_early_exit_numeric_changes": 114,
+  "recovered_b1_correct_ids": [
+    "gsm8k-aug-train-2084",
+    "gsm8k-aug-train-2160"
+  ],
+  "lost_early_exit_retained_b1_ids": [
+    "gsm8k-aug-train-2005",
+    "gsm8k-aug-train-2155",
+    "gsm8k-aug-train-2157"
+  ],
+  "changed_correctness_examples": [
+    {
+      "id": "gsm8k-aug-train-2005",
+      "question": "During a spelling competition, the first participant spelled 20 words in 5 minutes. The second participant spelled double that amount, and the third participant spelled 50% less than the second participant. How many words did the third participant spell?",
+      "gold": "20",
+      "predictions": {
+        "two_2": "40",
+        "b1_2": "20",
+        "b1_4": "20"
+      }
+    },
+    {
+      "id": "gsm8k-aug-train-2084",
+      "question": "Olivia ate 4 pieces of candy and Sarah ate twice as much as Olivia. How many pieces of candy did Sarah eat?",
+      "gold": "8",
+      "predictions": {
+        "b1_4": "8",
+        "b1_2": "2",
+        "two_2": "8"
+      }
+    },
+    {
+      "id": "gsm8k-aug-train-2123",
+      "question": "Lara needs to visit several stores in a day. She drives 12 miles to a grocery store, 18 miles to a clothing store, and 6 miles to a book store. How many miles would Lara have driven when she is halfway through her trip?",
+      "gold": "18",
+      "predictions": {
+        "b1_2": "12",
+        "two_2": "18",
+        "b1_4": "12"
+      }
+    },
+    {
+      "id": "gsm8k-aug-train-2151",
+      "question": "A basket contains 8 apples, 4 oranges and some bananas. If overall, there are three times as many bananas as oranges, then how many pieces of fruit are in the basket?",
+      "gold": "24",
+      "predictions": {
+        "b1_4": "8",
+        "two_2": "8",
+        "b1_2": "24"
+      }
+    },
+    {
+      "id": "gsm8k-aug-train-2155",
+      "question": "The mayor wants to distribute the city funds equally among 5 different charity organizations. There are $5,000 funds available in the city. How much funds does each charity organization receive?",
+      "gold": "1000",
+      "predictions": {
+        "two_2": "5000",
+        "b1_2": "1000",
+        "b1_4": "1000"
+      }
+    },
+    {
+      "id": "gsm8k-aug-train-2157",
+      "question": "In chemistry lab, measure of concentration is expressed in moles/liter. Now, if a solution has 4 moles of solute dissolved in a 2 liter solvent. What is the concentration of the solution?",
+      "gold": "2",
+      "predictions": {
+        "b1_4": "2",
+        "two_2": "8",
+        "b1_2": "2"
+      }
+    },
+    {
+      "id": "gsm8k-aug-train-2160",
+      "question": "Natalie is filling a large water tank that can hold 300 liters of water. She can fill it using a hose that pumps 10 liters of water per minute. How long until the tank is full?",
+      "gold": "30",
+      "predictions": {
+        "two_2": "30",
+        "b1_4": "30",
+        "b1_2": "300"
+      }
+    },
+    {
+      "id": "gsm8k-aug-train-2192",
+      "question": "Maria baked 20 cookies. She gives 4 cookies to each of her 3 friends. How many cookies does she have left?",
+      "gold": "8",
+      "predictions": {
+        "b1_4": "20",
+        "b1_2": "3",
+        "two_2": "8"
+      }
+    }
+  ],
+  "mean_latency_reduction_fraction": 0.18105128815935256,
+  "independent_server_archive_sha256_available": true,
+  "server_archive_sha256_matches": true,
+  "weight_reload_performed": false,
+  "trained_weight_hash_recomputed": false,
+  "limitations": [
+    "No trained weights in archive; checkpoint and optimizer-state contents not reloaded locally.",
+    "Single seed, reused validation, historical test-informed baseline selection.",
+    "K+1 explanation slots change 5 to 3; target grouping changes with K.",
+    "No test-set or step-explanation evaluation in this export."
+  ]
+}

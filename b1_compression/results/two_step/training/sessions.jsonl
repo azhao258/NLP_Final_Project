@@ -1,0 +1,2 @@
+{"session_id": "bb14b5be94074ce39cb017e4eaa1b0f1", "start_update": 0, "completed_updates": 2, "seconds": 19.585867418998532, "gpu_count": 1, "status": "paused", "loop_seconds": 14.177646799002105, "note": "Includes load/save and caught failures; SIGKILL needs external accounting."}
+{"session_id": "6be3e85560f4401095dcda6d1560f083", "start_update": 2, "completed_updates": 750, "seconds": 3321.7827808449983, "gpu_count": 1, "status": "complete", "loop_seconds": 3315.145427055002, "note": "Includes load/save and caught failures; SIGKILL needs external accounting."}

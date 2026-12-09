@@ -1,0 +1,13 @@
+{
+  "filter": "model == b1",
+  "steps_rows": 1000,
+  "source_summary": {
+    "path": "server_backup_baseline_tuning_20261124/baseline_tuning_runs/b1_analysis/summary.json",
+    "sha256": "0d05e11342aae5a0f4a5a80674aabb85cf9a84e783c45f28e7759a68a115a428"
+  },
+  "source_steps": {
+    "path": "server_backup_baseline_tuning_20261124/baseline_tuning_runs/b1_analysis/steps.csv",
+    "sha256": "d30925b76e7cc87d9b3d9bfd60a1738b88da232c46995e29763f9e9c80a4d544"
+  },
+  "note": "Original analysis also contains v1/v2/v3; this bundle includes only the B1 model record and B1 step rows."
+}
