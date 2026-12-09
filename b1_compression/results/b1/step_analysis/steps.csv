@@ -1,0 +1,1001 @@
+model,id,slot,generated,reference,valid_reference,strict_match,conservative_equivalent,operand_match,operator_match,result_match
+b1,gsm8k-aug-train-2000,0,<<3*15=45>>,<<38-10=28>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2000,1, <<3*4=12>>, <<28/2=14>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2000,2, <<2*3=6>>, <<38+14=52>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2000,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2000,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2001,0,<<3*15=45>>,<<3*9=27>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2001,1, <<3*4=12>>, <<6-1=5>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2001,2, <<2*3=6>>, <<5+27+9=41>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2001,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2001,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2002,0,<<3*15=45>>,<<400/20=20>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2002,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2002,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2002,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2002,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2003,0,<<3*15=45>>,<<12*24=288>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2003,1, <<3*4=12>>, <<288-34=254>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2003,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2003,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2003,4, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2004,0,<<3*15=45>>,<<200-50*.01*200=100>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2004,1, <<3*4=12>>, <<2*100=200>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2004,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2004,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2004,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2005,0,<<3*15=45>>,<<20*2=40>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2005,1, <<3*4=12>>, <<40/2=20>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2005,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2005,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2005,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2006,0,<<3*15=45>>,<<3*2=6>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2006,1, <<3*4=12>>, <<3+6=9>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2006,2, <<2*3=6>>, <<9*4=36>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2006,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2006,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2007,0,<<3*15=45>>,<<3*2=6>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2007,1, <<3*4=12>>, <<.5*3=1.5>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2007,2, <<2*3=6>>, <<3*6=18>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2007,3, <<2*3=6>>, <<3+6+2+18=29>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2007,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2008,0,<<3*15=45>>,<<5*3=15>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2008,1, <<3*4=12>>, <<2*15=30>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2008,2, <<2*3=6>>, <<15+30=45>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2008,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2008,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2009,0,<<3*15=45>>,<<8+3=11>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2009,1, <<3*4=12>>, <<15-11=4>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2009,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2009,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2009,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2010,0,<<3*12=36>>,<<2*3.14*50=314>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2010,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2010,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2010,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2010,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2011,0,<<3*15=45>>,<<2*15=30>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2011,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2011,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2011,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2011,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2012,0,<<3*12=36>>,<<1/4*500=125>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2012,1, <<3*4=12>>, <<500-125=375>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2012,2, <<3*2=6>>, <<375+100=475>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2012,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2012,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2013,0,<<3*15=45>>,<<2*3=6>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2013,1, <<3*4=12>>, <<6+2=8>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2013,2, <<2*3=6>>, <<8*2=16>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2013,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2013,4, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2014,0,<<3*15=45>>,<<8+7=15>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2014,1, <<3*4=12>>, <<6+5=11>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2014,2, <<3*4=12>>, <<15+11-3=23>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2014,3, <<3*2=6>>, <<-3=-3>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2014,4, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2015,0,<<3*15=45>>,<<5*25=125>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2015,1, <<3*4=12>>, <<4*1=4>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2015,2, <<3*2=6>>, <<4*5=20>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2015,3, <<2*3=6>>, <<20-5=15>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2015,4, <<3*2=6>>, <<125/15=8.33>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2016,0,<<3*15=45>>,<<2*25=50>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2016,1, <<3*4=12>>, <<10+50+15=75>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2016,2, <<3*2=6>>, <<75*.20=15>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2016,3, <<2*3=6>>, <<75+15=90>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2016,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2017,0,<<3*15=45>>,<<15*8=120>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2017,1, <<3*4=12>>, <<120*4=480>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2017,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2017,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2017,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2018,0,<<3*15=45>>,<<18*6=108>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2018,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2018,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2018,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2018,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2019,0,<<3*12=36>>,<<3*15=45>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2019,1, <<3*4=12>>, <<2*10=20>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2019,2, <<2*3=6>>, <<5*5=25>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2019,3, <<2*3=6>>, <<45+20+25=90>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2019,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2020,0,<<3*15=45>>,<<12+4=16>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2020,1, <<3*4=12>>, <<16*2=32>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2020,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2020,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2020,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2021,0,<<3*15=45>>,<<5/1.5=3.33333>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2021,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2021,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2021,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2021,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2022,0,<<3*15=45>>,<<20*7=140>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2022,1, <<3*4=12>>, <<300-140=160>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2022,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2022,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2022,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2023,0,<<3*12=36>>,<<15*10=150>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2023,1, <<3*4=12>>, <<150*5=750>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2023,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2023,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2023,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2024,0,<<3*12=36>>,<<8*10=80>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2024,1, <<3*4=12>>, <<150-80=70>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2024,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2024,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2024,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2025,0,<<3*15=45>>,<<4+1=5>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2025,1, <<3*4=12>>, <<5*30=150>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2025,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2025,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2025,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2026,0,<<3*12=36>>,<<5*2.5=12.5>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2026,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2026,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2026,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2026,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2027,0,<<3*15=45>>,<<25*1.5=37.5>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2027,1, <<3*4=12>>, <<12*3=36>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2027,2, <<3*2=6>>, <<37.5+36=73.5>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2027,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2027,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2028,0,<<3*15=45>>,<<1200/4=300>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2028,1, <<3*4=12>>, <<300/6=50>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2028,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2028,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2028,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2029,0,<<3*15=45>>,<<30*12=360>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2029,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2029,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2029,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2029,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2030,0,<<3*15=45>>,<<15+25=40>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2030,1, <<3*4=12>>, <<50-40=10>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2030,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2030,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2030,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2031,0,<<3*15=45>>,<<5000*50/100=2500>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2031,1, <<3*4=12>>, <<5000+2500=7500>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2031,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2031,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2031,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2032,0,<<3*15=45>>,<<120*30=3600>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2032,1, <<3*4=12>>, <<75*3600=270000>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2032,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2032,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2032,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2033,0,<<3*15=45>>,<<50-20=30>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2033,1, <<3*4=12>>, <<1500/30=50>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2033,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2033,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2033,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2034,0,<<3*12=36>>,<<2*3=6>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2034,1, <<3*4=12>>, <<6*3=18>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2034,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2034,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2034,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2035,0,<<3*15=45>>,<<8-3-2-1=2>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2035,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2035,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2035,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2035,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2036,0,<<3*15=45>>,<<1000-50=950>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2036,1, <<3*4=12>>, <<950/20=47.5>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2036,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2036,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2036,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2037,0,<<3*15=45>>,<<8*3=24>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2037,1, <<3*4=12>>, <<24+3=27>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2037,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2037,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2037,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2038,0,<<3*15=45>>,<<11*2=22>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2038,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2038,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2038,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2038,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2039,0,<<3*15=45>>,<<4500*3/5=2700>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2039,1, <<3*4=12>>, <<4500-2700=1800>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2039,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2039,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2039,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2040,0,<<3*12=36>>,<<20/0.20=100>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2040,1, <<3*4=12>>, <<100-50=50>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2040,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2040,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2040,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2041,0,<<3*12=36>>,<<10*3=30>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2041,1, <<3*4=12>>, <<50-30=20>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2041,2, <<3*2=6>>, <<20/5=4>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2041,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2041,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2042,0,<<3*15=45>>,<<120/4=30>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2042,1, <<3*4=12>>, <<120+30=150>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2042,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2042,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2042,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2043,0,<<3*15=45>>,<<5*4=20>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2043,1, <<3*4=12>>, <<10*3=30>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2043,2, <<2*3=6>>, <<20+30=50>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2043,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2043,4, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2044,0,<<3*15=45>>,<<50*15=750>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2044,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2044,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2044,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2044,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2045,0,<<3*15=45>>,<<10+4=14>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2045,1, <<3*4=12>>, <<14*3=42>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2045,2, <<2*3=6>>, <<42-4=38>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2045,3, <<2*3=6>>, <<38-2=36>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2045,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2046,0,<<3*15=45>>,<<500*3=1500>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2046,1, <<3*4=12>>, <<1500*3=4500>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2046,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2046,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2046,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2047,0,<<3*15=45>>,<<2*5=10>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2047,1, <<3*4=12>>, <<2*3=6>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2047,2, <<2*3=6>>, <<6*2=12>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2047,3, <<2*3=6>>, <<10+12=22>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2047,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2048,0,<<3*15=45>>,<<60-5=55>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2048,1, <<3*4=12>>, <<60+60=120>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2048,2, <<2*3=6>>, <<120+55=175>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2048,3, <<2*3=6>>, <<55+3=58>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2048,4, <<2*3=6>>, <<58+175=233>> <<233/4=58.25>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2049,0,<<3*15=45>>,<<800/9=88.89>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2049,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2049,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2049,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2049,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2050,0,<<3*15=45>>,<<100*0.9=90>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2050,1, <<3*4=12>>, <<90*0.9=81>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2050,2, <<2*3=6>>, <<81*0.9=72.9>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2050,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2050,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2051,0,<<3*15=45>>,<<4*7=28>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2051,1, <<3*4=12>>, <<3*2=6>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2051,2, <<2*3=6>>, <<28+6=34>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2051,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2051,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2052,0,<<3*15=45>>,<<5*7=35>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2052,1, <<3*4=12>>, <<35/2=17.5>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2052,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2052,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2052,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2053,0,<<3*15=45>>,<<20*15=300>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2053,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2053,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2053,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2053,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2054,0,<<3*15=45>>,<<3*3=9>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2054,1, <<3*4=12>>, <<9/8=1.125>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2054,2, <<3*2=6>>, <<2*12=24>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2054,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2054,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2055,0,<<3*15=45>>,<<2*500=1000>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2055,1, <<3*4=12>>, <<1000/250=4>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2055,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2055,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2055,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2056,0,<<3*12=36>>,<<36/3=12>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2056,1, <<3*4=12>>, <<12/2=6>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2056,2, <<2*3=6>>, <<6/1=6>><|endoftext|>,True,False,False,False,False,True
+b1,gsm8k-aug-train-2056,3, <<2*3=6>>, <<36/3=12>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2056,4, <<2*3=6>>, <<12-6=6>><|endoftext|>,True,False,False,False,False,True
+b1,gsm8k-aug-train-2057,0,<<3*15=45>>,<<1+6=7>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2057,1, <<3*4=12>>, <<7*3=21>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2057,2, <<2*3=6>>, <<21/5=4.2>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2057,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2057,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2058,0,<<3*12=36>>,<<4+8=12>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2058,1, <<3*4=12>>, <<2+3=5>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2058,2, <<2*3=6>>, <<18+12-5=25>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2058,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2058,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2059,0,<<3*15=45>>,<<10*8=80>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2059,1, <<3*4=12>>, <<80*15=1200>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2059,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2059,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2059,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2060,0,<<3*15=45>>,<<4*10=40>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2060,1, <<3*4=12>>, <<40/8=5>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2060,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2060,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2060,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2061,0,<<3*15=45>>,<<12*4=48>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2061,1, <<3*4=12>>, <<8*6=48>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2061,2, <<3*2=6>>, <<48+48=96>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2061,3, <<2*3=6>>, <<180-96=84>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2061,4, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2062,0,<<3*15=45>>,<<7*12=84>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2062,1, <<3*4=12>>, <<5*3=15>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2062,2, <<2*3=6>>, <<84+15=99>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2062,3, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2062,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2063,0,<<3*15=45>>,<<5*8=40>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2063,1, <<3*4=12>>, <<2*6=12>><|endoftext|>,True,False,False,False,True,True
+b1,gsm8k-aug-train-2063,2, <<3*2=6>>, <<5*2=10>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2063,3, <<2*3=6>>, <<40+12+10=62>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2063,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2064,0,<<3*15=45>>,<<20*25=500>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2064,1, <<3*4=12>>, <<500/400=1.25>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2064,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2064,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2064,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2065,0,<<3*15=45>>,<<7+5=12>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2065,1, <<3*4=12>>, <<7*2=14>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2065,2, <<3*2=6>>, <<7+12+14=33>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2065,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2065,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2066,0,<<3*15=45>>,<<280/20=14>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2066,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2066,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2066,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2066,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2067,0,<<3*15=45>>,<<90/10=9>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2067,1, <<3*4=12>>, <<1/3*9=3>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2067,2, <<2*3=6>>, <<9-3=6>><|endoftext|>,True,False,False,False,False,True
+b1,gsm8k-aug-train-2067,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2067,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2068,0,<<3*15=45>>,<<2*15=30>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2068,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2068,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2068,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2068,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2069,0,<<3*15=45>>,<<150/60=2.5>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2069,1, <<3*4=12>>, <<60*2.5=150>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2069,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2069,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2069,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2070,0,<<3*15=45>>,<<500*5=2500>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2070,1, <<3*4=12>>, <<500*2=1000>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2070,2, <<2*3=6>>, <<2500+1000=3500>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2070,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2070,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2071,0,<<3*12=36>>,<<50*6=300>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2071,1, <<3*4=12>>, <<300*5=1500>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2071,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2071,3, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2071,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2072,0,<<3*15=45>>,<<3*5=15>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2072,1, <<3*4=12>>, <<15*15=225>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2072,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2072,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2072,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2073,0,<<3*12=36>>,<<1000*.30=300>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2073,1, <<3*4=12>>, <<1000*.10=100>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2073,2, <<2*3=6>>, <<1000-300-100=600>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2073,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2073,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2074,0,<<3*15=45>>,<<4*3=12>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2074,1, <<3*4=12>>, <<12*15=180>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2074,2, <<3*2=6>>, <<2*3=6>><|endoftext|>,True,False,True,True,True,True
+b1,gsm8k-aug-train-2074,3, <<2*3=6>>, <<6*12=72>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2074,4, <<2*3=6>>, <<180+72=252>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2075,0,<<3*15=45>>,<<2*3=6>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2075,1, <<3*4=12>>, <<4*2=8>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2075,2, <<2*3=6>>, <<5*1=5>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2075,3, <<2*3=6>>, <<6+8+5=19.00>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2075,4, <<2*3=6>>, <<20-19=1>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2076,0,<<3*15=45>>,<<180*0.45=81>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2076,1, <<3*4=12>>, <<180-81=99>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2076,2, <<2*3=6>>, <<99*0.20=19.8>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2076,3, <<2*3=6>>, <<99-20=79>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2076,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2077,0,<<3*15=45>>,<<40*4=160>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2077,1, <<3*4=12>>, <<160/2=80>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2077,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2077,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2077,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2078,0,<<3*15=45>>,<<2*500=1000>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2078,1, <<3*4=12>>, <<500+1000+2000=3500>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2078,2, <<3*2=6>>, <<7000-3500=3500>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2078,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2078,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2079,0,<<3*12=36>>,<<20-10=10>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2079,1, <<3*4=12>>, <<4/5*10=8>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2079,2, <<2*3=6>>, <<8-20=-12>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2079,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2079,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2080,0,<<3*15=45>>,<<50*2=100>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2080,1, <<3*4=12>>, <<40*1.5=60>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2080,2, <<3*2=6>>, <<30*3=90>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2080,3, <<3*2=6>>, <<100+60+90=250>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2080,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2081,0,<<3*12=36>>,<<6*100=600>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2081,1, <<3*4=12>>, <<4*200=800>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2081,2, <<2*3=6>>, <<600+800=1400>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2081,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2081,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2082,0,<<3*15=45>>,<<60/4=15>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2082,1, <<3*4=12>>, <<60/3=20>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2082,2, <<2*3=6>>, <<15+20=35>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2082,3, <<2*3=6>>, <<60-35=25>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2082,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2083,0,<<3*15=45>>,<<30/100*400=120>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2083,1, <<3*4=12>>, <<120/3=40>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2083,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2083,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2083,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2084,0,<<3*15=45>>,<<4*2=8>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2084,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2084,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2084,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2084,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2085,0,<<3*15=45>>,<<50*30=1500>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2085,1, <<3*4=12>>, <<75*30=2250>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2085,2, <<2*3=6>>, <<2250-1500=750>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2085,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2085,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2086,0,<<3*12=36>>,<<200/5=40>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2086,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2086,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2086,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2086,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2087,0,<<3*15=45>>,<<8.5-1.5=7>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2087,1, <<3*4=12>>, <<7*5=35>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2087,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2087,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2087,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2088,0,<<3*12=36>>,<<50-10=40>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2088,1, <<3*4=12>>, <<40/3=13.33>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2088,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2088,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2088,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2089,0,<<3*15=45>>,<<60+78+90=228>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2089,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2089,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2089,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2089,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2090,0,<<3*15=45>>,<<1.5*5000=7500>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2090,1, <<3*4=12>>, <<7500+1000=8500>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2090,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2090,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2090,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2091,0,<<3*15=45>>,<<4*10=40>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2091,1, <<3*4=12>>, <<40*7=280>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2091,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2091,3, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2091,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2092,0,<<3*15=45>>,<<0.75*500=375>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2092,1, <<3*4=12>>, <<0.10*500=50>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2092,2, <<2*3=6>>, <<375-50=325>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2092,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2092,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2093,0,<<3*15=45>>,<<3*30=90>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2093,1, <<3*4=12>>, <<2*50=100>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2093,2, <<2*3=6>>, <<90+100=190>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2093,3, <<2*3=6>>, <<250-190=60>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2093,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2094,0,<<3*12=36>>,<<7*3=21>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2094,1, <<3*4=12>>, <<30+21=51>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2094,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2094,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2094,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2095,0,<<3*15=45>>,<<10+8=18>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2095,1, <<3*4=12>>, <<2.5*20=50>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2095,2, <<2*3=6>>, <<50-18=32>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2095,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2095,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2096,0,<<3*15=45>>,<<31-10=21>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2096,1, <<3*4=12>>, <<8*21=168>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2096,2, <<2*3=6>>, <<8+3=11>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2096,3, <<2*3=6>>, <<11*21=231>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2096,4, <<2*3=6>>, <<168+231=399>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2097,0,<<3*15=45>>,<<4*15=60>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2097,1, <<3*4=12>>, <<60+15=75>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2097,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2097,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2097,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2098,0,<<3*15=45>>,<<4500/500=9>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2098,1, <<3*4=12>>, <<9*32=288>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2098,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2098,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2098,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2099,0,<<3*15=45>>,<<80/4=20>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2099,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2099,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2099,3, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2099,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2100,0,<<3*12=36>>,<<900/20=45>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2100,1, <<3*4=12>>, <<60-45=15>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2100,2, <<3*2=6>>, <<45-15=30>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2100,3, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2100,4, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2101,0,<<3*15=45>>,<<100/4=25>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2101,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2101,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2101,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2101,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2102,0,<<3*12=36>>,<<8*1/4=2>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2102,1, <<3*4=12>>, <<8-2=6>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2102,2, <<2*3=6>>, <<2*6=12>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2102,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2102,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2103,0,<<3*12=36>>,<<3*15=45>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2103,1, <<3*4=12>>, <<2*45=90>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2103,2, <<2*3=6>>, <<15+45+90=150>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2103,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2103,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2104,0,<<3*15=45>>,<<60*3=180>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2104,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2104,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2104,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2104,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2105,0,<<3*15=45>>,<<500/100=5>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2105,1, <<3*4=12>>, <<5-3=2>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2105,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2105,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2105,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2106,0,<<3*15=45>>,<<25/100*8=2>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2106,1, <<3*4=12>>, <<8-2=6>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2106,2, <<3*2=6>>, <<8+6=14>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2106,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2106,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2107,0,<<3*15=45>>,<<2*(5+8)=26>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2107,1, <<3*4=12>>, <<26*6=156>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2107,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2107,3, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2107,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2108,0,<<3*15=45>>,<<120/8=15>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2108,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2108,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2108,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2108,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2109,0,<<3*15=45>>,<<2*4=8>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2109,1, <<3*4=12>>, <<8-2=6>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2109,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2109,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2109,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2110,0,<<3*15=45>>,<<10+13=23>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2110,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2110,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2110,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2110,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2111,0,<<3*15=45>>,<<18/2=9>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2111,1, <<3*4=12>>, <<9-5=4>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2111,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2111,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2111,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2112,0,<<3*15=45>>,<<2*10=20>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2112,1, <<3*4=12>>, <<1*7=7>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2112,2, <<2*3=6>>, <<20+7=27>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2112,3, <<2*3=6>>, <<3*5=15>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2112,4, <<2*3=6>>, <<27-15=12>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2113,0,<<3*15=45>>,<<200-75=125>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2113,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2113,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2113,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2113,4, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2114,0,<<3*15=45>>,<<250-70=180>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2114,1, <<3*4=12>>, <<180/50=3.6>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2114,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2114,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2114,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2115,0,<<3*15=45>>,<<45/12=3.75>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2115,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2115,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2115,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2115,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2116,0,<<3*15=45>>,<<5*3=15>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2116,1, <<3*4=12>>, <<25-15=10>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2116,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2116,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2116,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2117,0,<<3*15=45>>,<<5*4=20>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2117,1, <<3*4=12>>, <<50-20=30>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2117,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2117,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2117,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2118,0,<<3*15=45>>,<<30*3=90>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2118,1, <<3*4=12>>, <<1/5*90=18>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2118,2, <<2*3=6>>, <<90-18=72>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2118,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2118,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2119,0,<<3*15=45>>,<<60/2=30>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2119,1, <<3*4=12>>, <<60+30=90>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2119,2, <<2*3=6>>, <<60+30+90=180>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2119,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2119,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2120,0,<<3*15=45>>,<<160/20=8>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2120,1, <<3*4=12>>, <<240/30=8>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2120,2, <<2*3=6>>, <<8+8=16>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2120,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2120,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2121,0,<<3*15=45>>,<<12*2=24>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2121,1, <<3*4=12>>, <<24*2=48>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2121,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2121,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2121,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2122,0,<<3*12=36>>,<<250/5=50>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2122,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2122,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2122,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2122,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2123,0,<<3*15=45>>,<<12+18+6=36>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2123,1, <<3*4=12>>, <<36/2=18>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2123,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2123,3, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2123,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2124,0,<<3*15=45>>,<<12*3=36>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2124,1, <<3*4=12>>, <<36+10=46>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2124,2, <<3*2=6>>, <<46+36+12=94>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2124,3, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2124,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2125,0,<<3*12=36>>,<<1+2=3>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2125,1, <<3*4=12>>, <<4+3=7>><|endoftext|>,True,False,False,True,False,False
+b1,gsm8k-aug-train-2125,2, <<2*3=6>>, <<7-3=4>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2125,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2125,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2126,0,<<3*15=45>>,<<5/8*200=125>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2126,1, <<3*4=12>>, <<200-125=75>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2126,2, <<2*3=6>>, <<75*8=600>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2126,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2126,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2127,0,<<3*15=45>>,<<2+1=3>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2127,1, <<3*4=12>>, <<3*5=15>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2127,2, <<2*3=6>>, <<4*10=40>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2127,3, <<2*3=6>>, <<40/15=2.67>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2127,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2128,0,<<3*15=45>>,<<20*0.5=10>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2128,1, <<3*4=12>>, <<20-10=10>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2128,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2128,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2128,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2129,0,<<3*15=45>>,<<800*3=2400>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2129,1, <<3*4=12>>, <<2400-40=2360>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2129,2, <<2*3=6>>, <<800+2400+2360=5560>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2129,3, <<2*3=6>>, <<5560/4=1390>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2129,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2130,0,<<3*15=45>>,<<2*25=50>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2130,1, <<3*4=12>>, <<95-50=45>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2130,2, <<2*3=6>>, <<45/3=15>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2130,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2130,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2131,0,<<3*15=45>>,<<20+20=40>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2131,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2131,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2131,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2131,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2132,0,<<3*15=45>>,<<30/3=10>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2132,1, <<3*4=12>>, <<10*2=20>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2132,2, <<3*2=6>>, <<20*20=400>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2132,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2132,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2133,0,<<3*12=36>>,<<2*150+2*75=450>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2133,1, <<3*4=12>>, <<4*450=1800>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2133,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2133,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2133,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2134,0,<<3*15=45>>,<<12-3=9>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2134,1, <<3*4=12>>, <<12*2=24>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2134,2, <<2*3=6>>, <<12+9+24=45>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2134,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2134,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2135,0,<<3*15=45>>,<<14*2=28>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2135,1, <<3*4=12>>, <<14*3=42>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2135,2, <<3*2=6>>, <<42-28=14>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2135,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2135,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2136,0,<<3*15=45>>,<<70-15=55>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2136,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2136,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2136,3, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2136,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2137,0,<<3*12=36>>,<<45+45=90>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2137,1, <<3*4=12>>, <<90/60=1.5>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2137,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2137,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2137,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2138,0,<<3*15=45>>,<<10-2=8>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2138,1, <<3*4=12>>, <<26+10=36>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2138,2, <<2*3=6>>, <<36/2=18>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2138,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2138,4, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2139,0,<<3*12=36>>,<<1+8=9>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2139,1, <<3*4=12>>, <<27/9=3>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2139,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2139,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2139,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2140,0,<<3*15=45>>,<<8*25*.01=2>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2140,1, <<3*4=12>>, <<8-2=6>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2140,2, <<2*3=6>>, <<4*6=24>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2140,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2140,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2141,0,<<3*12=36>>,<<15*20=300>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2141,1, <<3*2=6>>, <<10*15=150>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2141,2, <<2*3=6>>, <<300-150=150>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2141,3, <<2*3=6>>, <<150/5=30>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2141,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2142,0,<<3*15=45>>,<<100*20/100=20>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2142,1, <<3*4=12>>, <<20/2=10>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2142,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2142,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2142,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2143,0,<<3*15=45>>,<<60/4=15>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2143,1, <<3*4=12>>, <<60/8=7.5>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2143,2, <<2*3=6>>, <<60-15-7.5=37.5>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2143,3, <<3*2=6>>, <<37.5+15=52.5>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2143,4, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2144,0,<<3*15=45>>,<<4*10=40>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2144,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2144,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2144,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2144,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2145,0,<<3*12=36>>,<<3+2+5+7=17>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2145,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2145,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2145,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2145,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2146,0,<<3*15=45>>,<<10*3=30>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2146,1, <<3*4=12>>, <<10+30=40>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2146,2, <<2*3=6>>, <<1/5*40=8>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2146,3, <<3*2=6>>, <<40-8=32>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2146,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2147,0,<<3*15=45>>,<<100/20=5>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2147,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2147,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2147,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2147,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2148,0,<<3*15=45>>,<<8+5=13>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2148,1, <<3*4=12>>, <<13-12=1>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2148,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2148,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2148,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2149,0,<<3*15=45>>,<<15/3=5>><|endoftext|>,True,False,False,True,False,False
+b1,gsm8k-aug-train-2149,1, <<3*4=12>>, <<5*0.8=4>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2149,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2149,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2149,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2150,0,<<3*15=45>>,<<150/5=30>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2150,1, <<3*4=12>>, <<6*3=18>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2150,2, <<2*3=6>>, <<150-18=132>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2150,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2150,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2151,0,<<3*12=36>>,<<3*4=12>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2151,1, <<3*4=12>>, <<8+4+12=24>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2151,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2151,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2151,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2152,0,<<3*12=36>>,<<0.15*2500=375>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2152,1, <<3*4=12>>, <<2500+375=2875>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2152,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2152,3, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2152,4, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2153,0,<<3*12=36>>,<<4000*3=12000>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2153,1, <<3*4=12>>, <<12*12000=144000>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2153,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2153,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2153,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2154,0,<<3*15=45>>,<<1/5+1/10=0.3>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2154,1, <<3*4=12>>, <<1/0.3=3.33>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2154,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2154,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2154,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2155,0,<<3*15=45>>,<<5000/5=1000>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2155,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2155,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2155,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2155,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2156,0,<<3*15=45>>,<<150*50=7500>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2156,1, <<3*4=12>>, <<150/4=37.5>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2156,2, <<3*2=6>>, <<37.5*300=11250>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2156,3, <<2*3=6>>, <<11250-7500=3750>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2156,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2157,0,<<3*12=36>>,<<4/2=2>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2157,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2157,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2157,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2157,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2158,0,<<3*12=36>>,<<18*20=360>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2158,1, <<3*4=12>>, <<360/2=180>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2158,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2158,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2158,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2159,0,<<3*15=45>>,<<3*5=15>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2159,1, <<3*4=12>>, <<15-5=10>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2159,2, <<2*3=6>>, <<35-30=5>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2159,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2159,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2160,0,<<3*15=45>>,<<300/10=30>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2160,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2160,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2160,3, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2160,4, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2161,0,<<3*15=45>>,<<50*.01*60=30>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2161,1, <<3*2=6>>, <<60-30=30>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2161,2, <<2*3=6>>, <<25*.01*30=7.5>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2161,3, <<2*3=6>>, <<30-7.5=22.5>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2161,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2162,0,<<3*15=45>>,<<10*2=20>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2162,1, <<3*4=12>>, <<20+7=27>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2162,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2162,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2162,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2163,0,<<3*15=45>>,<<20*15/100=3>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2163,1, <<3*4=12>>, <<20-3=17>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2163,2, <<2*3=6>>, <<17*3=51>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2163,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2163,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2164,0,<<3*15=45>>,<<60/2=30>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2164,1, <<3*4=12>>, <<30*1/3=10>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2164,2, <<2*3=6>>, <<30-10=20>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2164,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2164,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2165,0,<<3*15=45>>,<<20000*15/100=3000>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2165,1, <<3*4=12>>, <<3000*3=9000>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2165,2, <<3*2=6>>, <<20000-9000=11000>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2165,3, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2165,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2166,0,<<3*15=45>>,<<25-5=20>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2166,1, <<3*4=12>>, <<20+10=30>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2166,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2166,3, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2166,4, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2167,0,<<3*15=45>>,<<100/5=20>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2167,1, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2167,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2167,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2167,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2168,0,<<3*12=36>>,<<200/4=50>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2168,1, <<3*4=12>>, <<250/50=5>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2168,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2168,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2168,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2169,0,<<3*15=45>>,<<200*0.2=40>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2169,1, <<3*4=12>>, <<40*40=1600>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2169,2, <<2*3=6>>, <<1.5*40=60>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2169,3, <<2*3=6>>, <<1600-60=1540>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2169,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2170,0,<<3*15=45>>,<<150*25/100=37.5>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2170,1, <<3*4=12>>, <<150-37.5=112.5>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2170,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2170,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2170,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2171,0,<<3*12=36>>,<<75+85+115=275>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2171,1, <<3*4=12>>, <<320-275=45>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2171,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2171,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2171,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2172,0,<<3*15=45>>,<<10*20=200>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2172,1, <<3*4=12>>, <<15*4=60>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2172,2, <<2*3=6>>, <<200-60=140>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2172,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2172,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2173,0,<<3*15=45>>,<<15*4=60>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2173,1, <<3*4=12>>, <<20*2=40>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2173,2, <<2*3=6>>, <<60+40=100>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2173,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2173,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2174,0,<<3*15=45>>,<<12*4=48>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2174,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2174,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2174,3, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2174,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2175,0,<<3*12=36>>,<<30+45=75>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2175,1, <<3*4=12>>, <<100-75=25>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2175,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2175,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2175,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2176,0,<<3*12=36>>,<<2*7=14>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2176,1, <<3*4=12>>, <<2*(7-3)=8>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2176,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2176,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2176,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2177,0,<<3*15=45>>,<<5*2=10>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2177,1, <<3*4=12>>, <<10/10=1>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2177,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2177,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2177,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2178,0,<<3*15=45>>,<<15+5=20>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2178,1, <<3*4=12>>, <<15-7=8>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2178,2, <<2*3=6>>, <<20+8=28>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2178,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2178,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2179,0,<<3*15=45>>,<<6*10=60>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2179,1, <<3*4=12>>, <<60*20=1200>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2179,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2179,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2179,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2180,0,<<3*12=36>>,<<100-50=50>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2180,1, <<3*4=12>>, <<50/10=5>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2180,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2180,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2180,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2181,0,<<3*12=36>>,<<6*7=42>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2181,1, <<3*4=12>>, <<42*15=630>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2181,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2181,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2181,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2182,0,<<3*15=45>>,<<16-0=16>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2182,1, <<3*4=12>>, <<16*2=32>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2182,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2182,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2182,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2183,0,<<3*15=45>>,<<30/100*70=21>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2183,1, <<3*4=12>>, <<70-21=49>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2183,2, <<2*3=6>>, <<1/4*49=12.25>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2183,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2183,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2184,0,<<3*15=45>>,<<4*25=100>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2184,1, <<3*4=12>>, <<100*2=200>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2184,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2184,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2184,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2185,0,<<3*12=36>>,<<600/2=300>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2185,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2185,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2185,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2185,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2186,0,<<3*15=45>>,<<800-2*200=400>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2186,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2186,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2186,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2186,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2187,0,<<3*15=45>>,<<5*8=40>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2187,1, <<3*4=12>>, <<40-22=18>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2187,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2187,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2187,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2188,0,<<3*12=36>>,<<130-78=52>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2188,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2188,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2188,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2188,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2189,0,<<3*15=45>>,<<5*4=20>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2189,1, <<3*4=12>>, <<20/0.75=26.67>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2189,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2189,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2189,4, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2190,0,<<3*12=36>>,<<27-7=20>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2190,1, <<3*4=12>>, <<20+15=35>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2190,2, <<3*2=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2190,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2190,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2191,0,<<3*15=45>>,<<12*1/3=4>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2191,1, <<3*4=12>>, <<12*1/4=3>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2191,2, <<2*3=6>>, <<4+3+3=10>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2191,3, <<3*2=6>>, <<12-10=2>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2191,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2192,0,<<3*15=45>>,<<4*3=12>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2192,1, <<3*4=12>>, <<20-12=8>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2192,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2192,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2192,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2193,0,<<3*15=45>>,<<200*20*.01=40>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2193,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2193,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2193,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2193,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2194,0,<<3*12=36>>,<<70*.01*100=70>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2194,1, <<3*4=12>>, <<20*.01*70=14>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2194,2, <<2*3=6>>, <<70-14=56>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2194,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2194,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2195,0,<<3*12=36>>,<<10*20=200>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2195,1, <<3*4=12>>, <<5*25=125>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2195,2, <<3*2=6>>, <<3*2=6>><|endoftext|>,True,True,True,True,True,True
+b1,gsm8k-aug-train-2195,3, <<2*3=6>>, <<200+125+6=331>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2195,4, <<2*3=6>>, <<2*200=400>> <<2*125=250>> <<3*6=18>> <<400+250+18=668>> <<331+668=999>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2196,0,<<3*15=45>>,<<12*2=24>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2196,1, <<3*4=12>>, <<12*3=36>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2196,2, <<2*3=6>>, <<12+24+36=72>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2196,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2196,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2197,0,<<3*15=45>>,<<60/2=30>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2197,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2197,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2197,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2197,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2198,0,<<3*15=45>>,<<10*15=150>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2198,1, <<3*4=12>>, <<5*30=150>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2198,2, <<2*3=6>>, <<150+150=300>><|endoftext|>,True,False,False,False,False,False
+b1,gsm8k-aug-train-2198,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2198,4, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2199,0,<<3*15=45>>,<<8*4=32>><|endoftext|>,True,False,False,False,True,False
+b1,gsm8k-aug-train-2199,1, <<3*4=12>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2199,2, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2199,3, <<2*3=6>>,[PAD],False,,,,,
+b1,gsm8k-aug-train-2199,4, <<2*3=6>>,[PAD],False,,,,,

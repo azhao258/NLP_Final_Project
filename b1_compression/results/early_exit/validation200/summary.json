@@ -1,0 +1,112 @@
+{
+  "4": {
+    "n": 200,
+    "correct": 12,
+    "em": 0.06,
+    "retained_ids": [
+      "gsm8k-aug-train-2004",
+      "gsm8k-aug-train-2005",
+      "gsm8k-aug-train-2035",
+      "gsm8k-aug-train-2084",
+      "gsm8k-aug-train-2099",
+      "gsm8k-aug-train-2128",
+      "gsm8k-aug-train-2139",
+      "gsm8k-aug-train-2142",
+      "gsm8k-aug-train-2155",
+      "gsm8k-aug-train-2157",
+      "gsm8k-aug-train-2160",
+      "gsm8k-aug-train-2186"
+    ],
+    "lost_ids": [],
+    "gained_ids": [],
+    "retention": 1.0,
+    "mean_answer_nll": 2.4104130160808563,
+    "mean_nll_delta_vs4": 0.0,
+    "median_nll_delta_vs4": 0.0,
+    "nll_worse": 0,
+    "nll_better": 0,
+    "mean_seconds": 0.23548030157491667,
+    "median_seconds": 0.25992457850225037,
+    "p95_seconds": 0.2761732190010662,
+    "median_paired_speedup": 1.0,
+    "mean_answer_tokens": 5.045,
+    "parse_failures": 0,
+    "capped": 0
+  },
+  "3": {
+    "n": 200,
+    "correct": 6,
+    "em": 0.03,
+    "retained_ids": [
+      "gsm8k-aug-train-2004",
+      "gsm8k-aug-train-2005",
+      "gsm8k-aug-train-2157",
+      "gsm8k-aug-train-2186"
+    ],
+    "lost_ids": [
+      "gsm8k-aug-train-2035",
+      "gsm8k-aug-train-2084",
+      "gsm8k-aug-train-2099",
+      "gsm8k-aug-train-2128",
+      "gsm8k-aug-train-2139",
+      "gsm8k-aug-train-2142",
+      "gsm8k-aug-train-2155",
+      "gsm8k-aug-train-2160"
+    ],
+    "gained_ids": [
+      "gsm8k-aug-train-2057",
+      "gsm8k-aug-train-2159"
+    ],
+    "retention": 0.3333333333333333,
+    "mean_answer_nll": 2.423440722823143,
+    "mean_nll_delta_vs4": 0.013027706742286682,
+    "median_nll_delta_vs4": 0.009150087833404541,
+    "nll_worse": 106,
+    "nll_better": 94,
+    "mean_seconds": 0.2157091274400227,
+    "median_seconds": 0.23705025299932458,
+    "p95_seconds": 0.25144843900125124,
+    "median_paired_speedup": 1.098073411107111,
+    "mean_answer_tokens": 5.05,
+    "parse_failures": 0,
+    "capped": 0
+  },
+  "2": {
+    "n": 200,
+    "correct": 6,
+    "em": 0.03,
+    "retained_ids": [
+      "gsm8k-aug-train-2004",
+      "gsm8k-aug-train-2005",
+      "gsm8k-aug-train-2155",
+      "gsm8k-aug-train-2157"
+    ],
+    "lost_ids": [
+      "gsm8k-aug-train-2035",
+      "gsm8k-aug-train-2084",
+      "gsm8k-aug-train-2099",
+      "gsm8k-aug-train-2128",
+      "gsm8k-aug-train-2139",
+      "gsm8k-aug-train-2142",
+      "gsm8k-aug-train-2160",
+      "gsm8k-aug-train-2186"
+    ],
+    "gained_ids": [
+      "gsm8k-aug-train-2144",
+      "gsm8k-aug-train-2151"
+    ],
+    "retention": 0.3333333333333333,
+    "mean_answer_nll": 2.404584900140762,
+    "mean_nll_delta_vs4": -0.005828115940093994,
+    "median_nll_delta_vs4": -0.02768164873123169,
+    "nll_worse": 92,
+    "nll_better": 108,
+    "mean_seconds": 0.1937375324201457,
+    "median_seconds": 0.21423340500041377,
+    "p95_seconds": 0.22739712499969755,
+    "median_paired_speedup": 1.2186910876023873,
+    "mean_answer_tokens": 5.025,
+    "parse_failures": 0,
+    "capped": 0
+  }
+}

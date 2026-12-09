@@ -1,0 +1,31 @@
+{
+  "archive": "D:\\NLP_Final_Project\\latent_two_results.tar.gz",
+  "archive_sha256": "053c01aa579bd2b2a36252560a87ced8e4ac92d94d0b7604ca5946f6b870e632",
+  "independent_server_archive_sha256_available": true,
+  "archive_entries": 38,
+  "manifest_files_verified": 37,
+  "archived_source_matches_workspace": {
+    "latent_two/README.md": true,
+    "latent_two/__init__.py": true,
+    "latent_two/analyze.py": true,
+    "latent_two/audit.py": true,
+    "latent_two/evaluate.py": true,
+    "latent_two/export_results.py": true,
+    "latent_two/local_checks.json": true,
+    "latent_two/lock.json": true,
+    "latent_two/package.py": true,
+    "latent_two/protocol.py": true,
+    "latent_two/run_checks.py": true,
+    "latent_two/run_training.sh": true,
+    "latent_two/target_audit.json": true,
+    "latent_two/test_model.py": true,
+    "latent_two/test_protocol.py": true,
+    "latent_two/train.py": true,
+    "latent_two/two.json": true
+  },
+  "weights_included": false,
+  "checkpoint_sha256_reported": "45785c1912a48f906094097c2c8bfcfa54378aafae21a8831735afac9b9a91a5",
+  "server_archive_sha256": "053c01aa579bd2b2a36252560a87ced8e4ac92d94d0b7604ca5946f6b870e632",
+  "server_archive_sha256_matches": true,
+  "archive_members_rechecked": 38
+}

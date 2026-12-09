@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "b1_parity_rows": 200,
+  "no_parameter_updates": true,
+  "files": {
+    "config.json": "dd25ddef3d413c1c2a8e9d1ef4143181e2296c2d93afa08369b6b48033f6ac6b",
+    "predictions.jsonl": "517be50a7500913474eeed0abcdd832d3ddc6e958a8e372c9db6f2e0f009ce6b"
+  }
+}

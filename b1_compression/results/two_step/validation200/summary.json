@@ -1,0 +1,110 @@
+{
+  "arms": {
+    "b1_4": {
+      "n": 200,
+      "correct": 12,
+      "em": 0.06,
+      "retained_ids": [
+        "gsm8k-aug-train-2004",
+        "gsm8k-aug-train-2005",
+        "gsm8k-aug-train-2035",
+        "gsm8k-aug-train-2084",
+        "gsm8k-aug-train-2099",
+        "gsm8k-aug-train-2128",
+        "gsm8k-aug-train-2139",
+        "gsm8k-aug-train-2142",
+        "gsm8k-aug-train-2155",
+        "gsm8k-aug-train-2157",
+        "gsm8k-aug-train-2160",
+        "gsm8k-aug-train-2186"
+      ],
+      "lost_ids": [],
+      "gained_ids": [],
+      "mean_seconds": 0.24161620954950194,
+      "median_paired_speedup": 1.0,
+      "mean_answer_tokens": 5.045,
+      "parse_failures": 0,
+      "capped": 0
+    },
+    "b1_2": {
+      "n": 200,
+      "correct": 6,
+      "em": 0.03,
+      "retained_ids": [
+        "gsm8k-aug-train-2004",
+        "gsm8k-aug-train-2005",
+        "gsm8k-aug-train-2155",
+        "gsm8k-aug-train-2157"
+      ],
+      "lost_ids": [
+        "gsm8k-aug-train-2035",
+        "gsm8k-aug-train-2084",
+        "gsm8k-aug-train-2099",
+        "gsm8k-aug-train-2128",
+        "gsm8k-aug-train-2139",
+        "gsm8k-aug-train-2142",
+        "gsm8k-aug-train-2160",
+        "gsm8k-aug-train-2186"
+      ],
+      "gained_ids": [
+        "gsm8k-aug-train-2144",
+        "gsm8k-aug-train-2151"
+      ],
+      "mean_seconds": 0.19789838479973695,
+      "median_paired_speedup": 1.2197982998371488,
+      "mean_answer_tokens": 5.025,
+      "parse_failures": 0,
+      "capped": 0
+    },
+    "two_2": {
+      "n": 200,
+      "correct": 6,
+      "em": 0.03,
+      "retained_ids": [
+        "gsm8k-aug-train-2004",
+        "gsm8k-aug-train-2084",
+        "gsm8k-aug-train-2160"
+      ],
+      "lost_ids": [
+        "gsm8k-aug-train-2005",
+        "gsm8k-aug-train-2035",
+        "gsm8k-aug-train-2099",
+        "gsm8k-aug-train-2128",
+        "gsm8k-aug-train-2139",
+        "gsm8k-aug-train-2142",
+        "gsm8k-aug-train-2155",
+        "gsm8k-aug-train-2157",
+        "gsm8k-aug-train-2186"
+      ],
+      "gained_ids": [
+        "gsm8k-aug-train-2123",
+        "gsm8k-aug-train-2144",
+        "gsm8k-aug-train-2192"
+      ],
+      "mean_seconds": 0.19787128357038455,
+      "median_paired_speedup": 1.2193166187554505,
+      "mean_answer_tokens": 5.025,
+      "parse_failures": 0,
+      "capped": 0
+    }
+  },
+  "trained_vs_early_exit": {
+    "retained_ids": [
+      "gsm8k-aug-train-2004",
+      "gsm8k-aug-train-2144"
+    ],
+    "lost_ids": [
+      "gsm8k-aug-train-2005",
+      "gsm8k-aug-train-2151",
+      "gsm8k-aug-train-2155",
+      "gsm8k-aug-train-2157"
+    ],
+    "gained_ids": [
+      "gsm8k-aug-train-2084",
+      "gsm8k-aug-train-2123",
+      "gsm8k-aug-train-2160",
+      "gsm8k-aug-train-2192"
+    ]
+  },
+  "interpretation": "Descriptive reused-validation comparison only; no statistical equivalence or automatic baseline replacement."
+}

@@ -1,0 +1,7 @@
+{
+  "archive_sha256": "cda0866fc936f4d000ea1d87880212f3ad557cb1b1132b97724376e0429869d5",
+  "archive_bytes": 643736,
+  "files": 80,
+  "server_sha256_available": false,
+  "note": "Archive decompressed successfully; server digest was not supplied."
+}

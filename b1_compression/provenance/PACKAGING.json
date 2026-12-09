@@ -1,0 +1,21 @@
+{
+  "scope": [
+    "B1 baseline",
+    "frozen B1 early exit at 4/3/2 steps",
+    "matched training from shared initialization at 2 steps"
+  ],
+  "locked_source_files": 51,
+  "historical_source_recovery": {
+    "e4/analyze.py": "Exact bytes copied from e4_all/analyze.py",
+    "e2/summarize_baselines.py": "Exact bytes recovered from Git blob 31a84a77c09cf95e19fc4c7a886bde804e3a0346"
+  },
+  "originals_modified": false,
+  "training_started": false,
+  "inference_started": false,
+  "checkpoint_files_copied": false,
+  "notes": [
+    "Historical source contracts include references to v1, E5 and other prior experiments; they are preserved dependencies, not added experimental arms.",
+    "Original absolute server paths and export manifests are provenance only. The bundle MANIFEST.json describes the files actually distributed here.",
+    "Baseline B1 archive download record did not have an independent server archive digest. Do not reinterpret that record as a verified remote archive hash."
+  ]
+}

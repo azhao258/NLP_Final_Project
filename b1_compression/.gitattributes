@@ -1,0 +1,9 @@
+# New documentation and helper scripts use LF.
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+# Frozen files are hash-locked: never normalize their original line endings.
+source_snapshot/** -text
+data/** -text
+results/** -text
+provenance/** -text
